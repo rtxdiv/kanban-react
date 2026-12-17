@@ -1,6 +1,6 @@
 // бутстрап и точка входа
 // ипморты react
-import { StrictMode } from "react";
+import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client'
 
 // импорты компонентов и стилей
