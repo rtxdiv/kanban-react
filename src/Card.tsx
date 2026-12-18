@@ -3,7 +3,29 @@ import './Card.css'
 export default function Card() {
   return(
     <div className='card'>
-      карточка
+      <div className='label'>Заголовок</div>
+      <div className='progressBar'>
+        <div className='completedBar'></div>
+      </div>
+      <div className='textBlock'>
+        <div className='text'>Текст задачи возможно большой неизвестно знает только аллаh</div>
+        <div className='edit'>
+          <div className='editButton'>
+            <img alt='E'></img>
+          </div>
+        </div>
+      </div>
+      <div className='comments'>Некоторые комментарии к этой карточке включая списки заметки временные данные списки заметки временные данные списки заметки временные данные списки заметки временные данные</div>
+      <div className='time'>
+        <div className='created'>
+          <img alt='C'></img>
+          <p>10 дек. 2026</p>
+        </div>
+        <div className='deadline'>
+          <img alt='D'></img>
+          <p>20 дек. 2026</p>
+        </div>
+      </div>
     </div>
   )
 }

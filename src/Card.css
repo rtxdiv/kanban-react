@@ -1,5 +1,118 @@
 .card {
-  width: 180px;
-  height: 80px;
-  background: rgb(230, 230, 230);
+    width: 300px;
+    padding: 10px;
+    box-sizing: border-box;
+    background: #e6e6e6;
+
+    > .label {
+        padding: 10px 7px;
+        border: 1px #000000 solid;
+        font-size: 16px;
+        margin-bottom: 8px;
+    }
+    > .progressBar {
+        display: flex;
+        justify-content: start;
+        height: 5px;
+        border-radius: 100px;
+        background: #c8c8c8;
+        margin-bottom: 8px;
+
+        > .completedBar {
+            height: 100%;
+            width: 50px;
+            background: #4cc01a;
+        }
+    }
+    > .textBlock {
+        display: flex;
+        flex-direction: row;
+        margin-bottom: 8px;
+
+        > .text {
+            flex-grow: 1;
+            font-size: 15px;
+        }
+        > .edit {
+            display: flex;
+            align-items: start;
+            width: 110px;
+            justify-content: end;
+
+            > .editButton {
+                width: 80%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                aspect-ratio: 1/1;
+                background: #c8c8c8;
+                cursor: pointer;
+
+                > img {
+                    aspect-ratio: 1/1;
+                    width: 80%;
+                    background: #929292;
+                }
+            }
+        }
+    }
+    > .comments {
+        position: relative;
+        max-height: 80px;
+        font-size: 14px;
+        padding: 5px;
+        background: #c8c8c8;
+        overflow: hidden;
+    }
+    > .comments::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        height: 30px;
+        background: linear-gradient(to bottom, #c8c8c800, #c8c8c8);
+        pointer-events: none;
+    }
+    > .time {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        background: #c8c8c8;
+        margin-top: 15px;
+        padding: 6px 10px;
+        border-radius: 100px;
+
+        > .created {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            > img {
+                height: 18px;
+                background: #929292;
+                aspect-ratio: 1/1;
+                margin-right: 7px;
+            }
+            > p {
+                font-size: 13px;
+                margin: 0;
+            }
+        }
+        > .deadline {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            margin-left: 16px;
+            > img {
+                height: 18px;
+                background: #929292;
+                aspect-ratio: 1/1;
+                margin-right: 7px;
+            }
+            > p {
+                font-size: 13px;
+                margin: 0;
+            }
+        }
+    }
 }
