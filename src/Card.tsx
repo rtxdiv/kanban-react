@@ -1,11 +1,13 @@
 import './Card.css'
 
 export default function Card() {
-  return(
+  return (
     <div className='card'>
       <div className='label'>Заголовок</div>
-      <div className='progressBar'>
-        <div className='completedBar'></div>
+      <div className='progressBlock'>
+        <div className='progressBar'>
+          <div className='completedBar'></div>
+        </div>
       </div>
       <div className='textBlock'>
         <div className='text'>Текст задачи возможно большой неизвестно знает только аллаh</div>
