@@ -6,7 +6,7 @@ export default function Column(
   return (
     <div className='column'>
       <div className='header'>
-        <div className='label'>Некоторый текст Некоторый текст</div>
+        <div className='text'>Некоторый текст Некоторый текст</div>
         <div className='editButton'>
           <img alt='E'></img>
         </div>

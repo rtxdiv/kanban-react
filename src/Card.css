@@ -2,12 +2,18 @@
     width: 100%;
     padding: 10px;
     box-sizing: border-box;
-    background: #e6e6e6;
+    background: #f1f1f1;
+    border: 1px solid #9f9f9f;
+    font-family: "Trebuchet MS", "Segoe UI", sans-serif;
 
     > .label {
         padding: 10px 7px;
-        border: 1px #000000 solid;
-        font-size: 16px;
+        border: 1px #bcbcbc solid;
+        background: #ececec;
+        color: #493d2b;
+        font-size: 15px;
+        font-weight: 700;
+        line-height: 1.35;
         margin-bottom: 8px;
         cursor: grab;
         user-select: none;
@@ -26,7 +32,7 @@
             justify-content: start;
             height: 6px;
             border-radius: 100px;
-            background: #c8c8c8;
+            background: #d6dad2;
 
             > .completedBar {
                 height: 100%;
@@ -44,7 +50,12 @@
 
         > .text {
             flex-grow: 1;
+            min-width: 0;
+            max-width: 38ch;
+            color: #3e4d48;
             font-size: 15px;
+            line-height: 1.45;
+            margin-left: 2px;
         }
         > .editButton {
             display: flex;
@@ -52,7 +63,6 @@
             width: 35px;
             padding: 3px;
             box-sizing: border-box;
-            background: #c8c8c8;
             margin-left: 30px;
             cursor: pointer;
 
@@ -64,11 +74,13 @@
         }
     }
     > .comments {
-        position: relative;
-        max-height: 80px;
-        font-size: 14px;
         padding: 5px;
-        background: #c8c8c8;
+        position: relative;
+        max-height: 55px;
+        font-size: 13px;
+        line-height: 1.45;
+        color: #597481;
+        background: #d1dce1;
         overflow: hidden;
         cursor: pointer;
     }
@@ -78,15 +90,16 @@
         bottom: 0;
         left: 0;
         right: 0;
-        height: 30px;
-        background: linear-gradient(to bottom, #c8c8c800, #c8c8c8);
+        height: 30%;
+        background: linear-gradient(to bottom, #f1f1f100, #f1f1f1);
         pointer-events: none;
     }
     > .time {
         display: flex;
         flex-direction: row;
         flex-wrap: nowrap;
-        background: #c8c8c8;
+        background: #ffffff;
+        border: 1px #c2c2c2 solid;
         margin-top: 15px;
         padding: 6px 10px;
         border-radius: 100px;
@@ -96,6 +109,8 @@
             display: flex;
             flex-direction: row;
             align-items: center;
+            color: #536b64;
+
             > img {
                 height: 18px;
                 background: #929292;
@@ -103,8 +118,11 @@
                 margin-right: 7px;
             }
             > p {
-                font-size: 13px;
+                font-size: 12px;
+                font-weight: 600;
+                line-height: 1.2;
                 margin: 0;
+                white-space: nowrap;
             }
         }
         > .deadline {
@@ -112,6 +130,8 @@
             flex-direction: row;
             align-items: center;
             margin-left: 16px;
+            color: #925b45;
+
             > img {
                 height: 18px;
                 background: #929292;
@@ -119,8 +139,11 @@
                 margin-right: 7px;
             }
             > p {
-                font-size: 13px;
+                font-size: 12px;
+                font-weight: 700;
+                line-height: 1.2;
                 margin: 0;
+                white-space: nowrap;
             }
         }
     }
@@ -132,6 +155,9 @@
     justify-content: center;
     height: 40px;
     padding: 0;
+    background: #e4e4e4;
+    border: 1px dashed #a5a5a5;
+    cursor: pointer;
 
     > img {
         height: 80%;
