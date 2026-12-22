@@ -11,10 +11,8 @@ export default function Card() {
       </div>
       <div className='textBlock'>
         <div className='text'>Текст задачи возможно большой неизвестно знает только аллаh</div>
-        <div className='edit'>
-          <div className='editButton'>
-            <img alt='E'></img>
-          </div>
+        <div className='editButton'>
+          <img alt='E'></img>
         </div>
       </div>
       <div className='comments'>Некоторые комментарии к этой карточке включая списки заметки временные данные списки заметки временные данные списки заметки временные данные списки заметки временные данные</div>
@@ -28,6 +26,14 @@ export default function Card() {
           <p>20 дек. 2026</p>
         </div>
       </div>
+    </div>
+  )
+}
+
+export function CardAdd() {
+  return (
+    <div className='card' id='card_add'>
+      <img alt='A'></img>
     </div>
   )
 }

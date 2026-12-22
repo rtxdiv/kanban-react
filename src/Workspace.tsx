@@ -1,6 +1,6 @@
 import './Workspace.css'
-import Column from './Column'
-import Card from './Card'
+import Column, { ColumnAdd } from './Column'
+import Card, { CardAdd } from './Card'
 
 export default function Workspace() {
   return (
@@ -9,14 +9,18 @@ export default function Workspace() {
         <Card></Card>
         <Card></Card>
         <Card></Card>
+        <CardAdd></CardAdd>
       </Column>
       <Column>
         <Card></Card>
         <Card></Card>
+        <CardAdd></CardAdd>
       </Column>
       <Column>
         <Card></Card>
+        <CardAdd></CardAdd>
       </Column>
+      <ColumnAdd></ColumnAdd>
     </div>
   )
 }

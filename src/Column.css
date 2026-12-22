@@ -1,15 +1,78 @@
 .column {
     display: flex;
     flex-direction: column;
-    gap: 12px;
     width: 300px;
-    padding: 0 15px;
-    border-right: 2px #656565 dotted;
+
+    > .header {
+        display: flex;
+        flex-direction: row;
+        height: 40px;
+        background: #e6e6e6;
+        width: 100%;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 15px;
+        box-sizing: border-box;
+        border-right: 2px #656565 solid;
+
+        > .label {
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        > .editButton {
+            display: flex;
+            flex-shrink: 0;
+            height: 30px;
+            padding: 3px;
+            aspect-ratio: 1/1;
+            background: #c8c8c8;
+            justify-content: center;
+            align-items: center;
+            box-sizing: border-box;
+            margin-left: 10px;
+
+            > img {
+                width: 100%;
+                aspect-ratio: 1/1;
+                background: #929292;
+            }
+        }
+    }
+    > .cards {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        padding: 12px 15px 0 12px;
+        border-right: 2px #656565 dotted;
+    }
 }
-.column:first-child {
+.column:first-child .cards {
     padding-left: 0;
 }
-.column:last-child {
+.column:last-child .cards {
     padding-right: 0;
     border: none;
+}
+.column:last-child .header {
+    border: none;
+}
+
+#column_add {
+    width: auto;
+
+    > .header {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 0;
+        aspect-ratio: 1/1;
+
+        > img {
+            width: 80%;
+            aspect-ratio: 1/1;
+            background: #929292;
+        }
+    }
 }
