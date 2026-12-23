@@ -1,7 +1,50 @@
-.popup {
-    position: absolute;
-    width: 100vw;
-    height: 100vh;
-    background: #000000;
-    z-index: 1;
+#popupBg {
+    position: fixed;
+    inset: 0;
+    background: #000000aa;
+    z-index: 100;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    > #popupBlock {
+        display: flex;
+        flex-direction: column;
+        position: relative;
+        padding: 20px;
+        box-sizing: border-box;
+        z-index: 200;
+        background: #ffffff;
+        pointer-events: auto;
+        width: 450px;
+        height: 350px;
+        font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+
+        > .header {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+
+            > p {
+                margin: 0;
+                font-size: 18px;
+                font-weight: 700;
+            }
+            > .closeButton {
+                display: flex;
+                cursor: pointer;
+                width: 40px;
+                height: 40px;
+                padding: 4px;
+                box-sizing: border-box;
+
+                > img {
+                    width: 100%;
+                    aspect-ratio: 1/1;
+                    background: #c6c6c6;
+                }
+            }
+        }
+    }
 }

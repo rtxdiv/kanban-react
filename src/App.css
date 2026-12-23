@@ -4,6 +4,7 @@
     flex-direction: column;
     padding: 10px clamp(20px, 5vw, 50px);
     padding-bottom: 30px;
+    box-sizing: border-box;
 }
 
 #header {
@@ -13,4 +14,9 @@
     align-items: center;
     font-size: 24px;
     font-weight: 500;
+}
+
+#workspace {
+    display: flex;
+    flex-direction: row;
 }

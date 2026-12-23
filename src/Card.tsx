@@ -10,7 +10,7 @@ export default function Card() {
         </div>
       </div>
       <div className='textBlock'>
-        <div className='text'>Текст задачи возможно большой неизвестно знает только аллаh</div>
+        <div className='text'>Текст задачи текст задачи текст задачи текст задачи текст задачи</div>
         <div className='editButton'>
           <img alt='E'></img>
         </div>
@@ -30,9 +30,11 @@ export default function Card() {
   )
 }
 
-export function CardAdd() {
+export function CardAdd(
+  { onClick }: { onClick: () => void }
+) {
   return (
-    <div className='card' id='card_add'>
+    <div className='card' id='card_add' onClick={onClick}>
       <img alt='A'></img>
     </div>
   )

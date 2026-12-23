@@ -6,7 +6,7 @@ export default function Column(
   return (
     <div className='column'>
       <div className='header'>
-        <div className='text'>Некоторый текст Некоторый текст</div>
+        <div className='text'>/// Название столбца</div>
         <div className='editButton'>
           <img alt='E'></img>
         </div>
@@ -18,9 +18,11 @@ export default function Column(
   )
 }
 
-export function ColumnAdd() {
+export function ColumnAdd(
+  { onClick }: { onClick: () => void }
+) {
   return (
-    <div className='column' id='column_add'>
+    <div className='column' id='column_add' onClick={onClick}>
       <div className='header'>
         <img alt='A'></img>
       </div>

@@ -63,13 +63,13 @@
             width: 35px;
             padding: 3px;
             box-sizing: border-box;
-            margin-left: 30px;
+            margin-left: 20px;
             cursor: pointer;
 
             > img {
                 aspect-ratio: 1/1;
                 width: 100%;
-                background: #929292;
+                background: #c6c6c6;
             }
         }
     }
@@ -113,7 +113,7 @@
 
             > img {
                 height: 18px;
-                background: #929292;
+                background: #c6c6c6;
                 aspect-ratio: 1/1;
                 margin-right: 7px;
             }
@@ -134,7 +134,7 @@
 
             > img {
                 height: 18px;
-                background: #929292;
+                background: #c6c6c6;
                 aspect-ratio: 1/1;
                 margin-right: 7px;
             }
@@ -156,12 +156,12 @@
     height: 40px;
     padding: 0;
     background: #e4e4e4;
-    border: 1px dashed #a5a5a5;
+    border: 1px dashed #9c9c9c;
     cursor: pointer;
 
     > img {
         height: 80%;
         aspect-ratio: 1/1;
-        background: #929292;
+        background: #c6c6c6;
     }
 }
